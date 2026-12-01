@@ -10,6 +10,9 @@ layout: default
 ----
 ### 2026
 
+Dec 01, 2026\
+<img src="/image/talk-icon.png" style="width:30px;height:30px;"> Contributed talk at **Galaxy Mergers and Interactions in the Era of Space Telescopes**, Changzhou, Jiangsu
+
 Nov 16, 2026\
 <img src="/image/paper-icon.png" style="width:30px;height:30px;"> **The LAMOST Galaxy Parameter Catalog (LAGC): Stellar Populations, Kinematics, and Emission Lines of Galaxies in the LAMOST Spectroscopic Survey** by Lu et al., [arXiv](https://arxiv.org/abs/2611.20917)
 

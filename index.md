@@ -45,10 +45,13 @@ Our group welcomes students interested in galaxy evolution, observational astron
 
 #### ⏳ Upcoming / 近期预告
 
-Dec 01, 2026\
-<img src="/image/talk-icon.png" style="width:30px;height:30px;"> Contributed talk at **Galaxy Mergers and Interactions in the Era of Space Telescopes**, Changzhou, Jiangsu
+Jan 11, 2027\
+<img src="/image/talk-icon.png" style="width:30px;height:30px;"> Contributed talk at **Interstellar Physics and Chemistry Symposium**, Guangzhou, Guangdong
 
 #### ⏮ Past / 往期动态
+
+Dec 01, 2026\
+<img src="/image/talk-icon.png" style="width:30px;height:30px;"> Contributed talk at **Galaxy Mergers and Interactions in the Era of Space Telescopes**, Changzhou, Jiangsu
 
 Nov 16, 2026\
 <img src="/image/paper-icon.png" style="width:30px;height:30px;"> **The LAMOST Galaxy Parameter Catalog (LAGC): Stellar Populations, Kinematics, and Emission Lines of Galaxies in the LAMOST Spectroscopic Survey** by Lu et al., [arXiv](https://arxiv.org/abs/2611.20917)
@@ -61,8 +64,5 @@ Oct 29, 2026\
 
 Oct 10, 2026\
 <img src="/image/paper-icon.png" style="width:30px;height:30px;"> **Photometric Identification and Dynamical Purification of Blue Horizontal-branch Stars in DESI MWS DR1** by Zhang et al., [arXiv](https://arxiv.org/abs/2610.15031)
-
-Sep 29, 2026\
-<img src="/image/talk-icon.png" style="width:30px;height:30px;"> Seminar talk at **Department of Astronomy, University of Science and Technology of China**
 
 👉 **[Previous News](./news)**

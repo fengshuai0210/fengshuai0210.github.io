@@ -20,6 +20,10 @@ layout: default
 
 ### 🏛 Conference Talk / 会议报告
 
+#### 2027
+
+51. *Star Formation and Chemical Evolution along the Merger Sequence*, **Interstellar Physics and Chemistry Symposium**, 2027.01.11, Guangzhou, Guangdong
+
 #### 2026
 
 50. *Star Formation Evolution along the Galaxy Merger Sequence*, **Galaxy Mergers and Interactions in the Era of Space Telescopes**, 2026.12.01, Changzhou, Jiangsu
