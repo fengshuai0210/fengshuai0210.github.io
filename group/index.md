@@ -22,9 +22,9 @@ We welcome highly motivated undergraduate and graduate students to join our grou
 
 ### 👥 Current Members / 团队成员
 
-Our group currently includes one master's student and twelve undergraduate students. Their research topics are listed below.
+Our group currently includes one master's student and eleven undergraduate students. Their research topics are listed below.
 
-目前课题组包括1名硕士研究生和12名本科生，研究课题如下。
+目前课题组包括1名硕士研究生和11名本科生，研究课题如下。
 
 | Name <br> 姓名 | Degree & Year <br> 学位与入学年份 | Research Topic <br> 研究课题 |
 |----------------|-------------------------------|-----------------------------|
@@ -33,7 +33,6 @@ Our group currently includes one master's student and twelve undergraduate stude
 | Weiqi Fan <br> 范炜奇  | BSc 2023 <br> 2023级本科 | Merging Galaxies in VLT-MUSE |
 | Qianyue Ma <br> 马骞玥 | BSc 2025 <br> 2025级本科 | Galaxy Interaction in Small Galaxy System |
 | Wanling Miao <br> 苗婉灵 | BSc 2025 <br> 2025级本科 | Galaxy Merger in IllustrisTNG |
-| Baoyi Chu <br> 褚宝宜 | BSc 2025 <br> 2025级本科 | Active Galactic Nuclei in Galaxy Pairs |
 | Yan Zhang <br> 张岩 | BSc 2025 <br> 2025级本科 | Merging Galaxies in COSMOS-Web |
 | Xin Wang <br> 王鑫 | BSc 2025 <br> 2025级本科 | Circumgalactic Medium of Merging Galaxies |
 | Ruoxi Wang <br> 王若羲 | BSc 2025 <br> 2025级本科 | Gas Velocity-field Asymmetry in MaNGA Galaxies |
