@@ -22,9 +22,9 @@ We welcome highly motivated undergraduate and graduate students to join our grou
 
 ### 👥 Current Members / 团队成员
 
-Our group currently includes one master's student and twelve undergraduate students. Their research topics are listed below.
+Our group currently includes one master's student and fourteen undergraduate students. Their research topics are listed below.
 
-目前课题组包括1名硕士研究生和12名本科生，研究课题如下。
+目前课题组包括1名硕士研究生和14名本科生，研究课题如下。
 
 | Name <br> 姓名 | Degree & Year <br> 学位与入学年份 | Research Topic <br> 研究课题 |
 |----------------|-------------------------------|-----------------------------|
@@ -41,6 +41,8 @@ Our group currently includes one master's student and twelve undergraduate stude
 | Jianxiang Huang <br> 黄健翔 | BSc 2025 <br> 2025级本科 | Cold Gas Properties in Interacting Galaxies |
 | Boyu Yang <br> 杨博宇 | BSc 2025 <br> 2025级本科 | Black Hole Activity in Interacting Galaxies |
 | Yushuo Bai <br> 白雨硕 | BSc 2025 <br> 2025级本科 | Star Formation and Galaxy Structure in Interacting Galaxies |
+| Shuocheng Wang <br> 王烁程 | BSc 2025 <br> 2025级本科 | Stellar Populations and Star Formation History from Galaxy Spectra |
+| Yehang Niu <br> 牛晔航 | BSc 2025 <br> 2025级本科 | Galaxy Quenching across Environments |
 
 ---
 
