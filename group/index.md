@@ -28,19 +28,19 @@ Our group currently includes one master's student and fourteen undergraduate stu
 
 | Name <br> 姓名 | Degree & Year <br> 学位与入学年份 | Research Topic <br> 研究课题 |
 |----------------|-------------------------------|-----------------------------|
-| Bingxi Huo <br> 霍柄锡 | MSc 2025 <br> 2025级硕士 | Star Formation Distribution of  Galaxy Pairs |
+| Bingxi Huo <br> 霍柄锡 | MSc 2025 <br> 2025级硕士 | Star Formation Distribution of Galaxy Pairs |
 | Yijin Niu <br> 牛艺瑾  | BSc 2023 <br> 2023级本科 | Star Formation of Post-merger Galaxies |
 | Weiqi Fan <br> 范炜奇  | BSc 2023 <br> 2023级本科 | Merging Galaxies in VLT-MUSE |
-| Qianyue Ma <br> 马骞玥 | BSc 2025 <br> 2025级本科 | Galaxy Interaction in Small Galaxy System |
+| Qianyue Ma <br> 马骞玥 | BSc 2025 <br> 2025级本科 | Galaxy Interactions in Small Galaxy Systems |
 | Wanling Miao <br> 苗婉灵 | BSc 2025 <br> 2025级本科 | Galaxy Merger in IllustrisTNG |
 | Yan Zhang <br> 张岩 | BSc 2025 <br> 2025级本科 | Merging Galaxies in COSMOS-Web |
 | Xin Wang <br> 王鑫 | BSc 2025 <br> 2025级本科 | Circumgalactic Medium of Merging Galaxies |
 | Ruoxi Wang <br> 王若羲 | BSc 2025 <br> 2025级本科 | Gas Kinematic Asymmetry in MaNGA Galaxies |
 | Yongchang Hu <br> 胡永畅 | BSc 2025 <br> 2025级本科 | Gas Kinematics and Star Formation in Barred Galaxies |
 | Jiaying Qu <br> 渠佳颖 | BSc 2025 <br> 2025级本科 | Gas-phase Metallicity of Interacting Galaxies |
-| Jianxiang Huang <br> 黄健翔 | BSc 2025 <br> 2025级本科 | Cold Gas Properties in Interacting Galaxies |
-| Boyu Yang <br> 杨博宇 | BSc 2025 <br> 2025级本科 | Black Hole Activity in Interacting Galaxies |
-| Yushuo Bai <br> 白雨硕 | BSc 2025 <br> 2025级本科 | Star Formation and Galaxy Structure in Interacting Galaxies |
+| Jianxiang Huang <br> 黄健翔 | BSc 2025 <br> 2025级本科 | Cold Gas in Interacting Galaxies |
+| Boyu Yang <br> 杨博宇 | BSc 2025 <br> 2025级本科 | AGN Activity in Interacting Galaxies |
+| Yushuo Bai <br> 白雨硕 | BSc 2025 <br> 2025级本科 | Galaxy Structure and Star Formation in Interactions |
 | Shuocheng Wang <br> 王烁程 | BSc 2025 <br> 2025级本科 | Star Formation History of Merging Galaxies |
 | Yehang Niu <br> 牛晔航 | BSc 2025 <br> 2025级本科 | Galaxy Quenching across Environments |
 
