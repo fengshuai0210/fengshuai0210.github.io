@@ -35,13 +35,13 @@ Our group currently includes one master's student and fourteen undergraduate stu
 | Wanling Miao <br> 苗婉灵 | BSc 2025 <br> 2025级本科 | Galaxy Merger in IllustrisTNG |
 | Yan Zhang <br> 张岩 | BSc 2025 <br> 2025级本科 | Merging Galaxies in COSMOS-Web |
 | Xin Wang <br> 王鑫 | BSc 2025 <br> 2025级本科 | Circumgalactic Medium of Merging Galaxies |
-| Ruoxi Wang <br> 王若羲 | BSc 2025 <br> 2025级本科 | Gas Velocity-field Asymmetry in MaNGA Galaxies |
-| Yongchang Hu <br> 胡永畅 | BSc 2025 <br> 2025级本科 | Signatures of Gas Inflows in MaNGA Disk Galaxies |
+| Ruoxi Wang <br> 王若羲 | BSc 2025 <br> 2025级本科 | Gas Kinematic Asymmetry in MaNGA Galaxies |
+| Yongchang Hu <br> 胡永畅 | BSc 2025 <br> 2025级本科 | Gas Kinematics and Star Formation in Barred Galaxies |
 | Jiaying Qu <br> 渠佳颖 | BSc 2025 <br> 2025级本科 | Gas-phase Metallicity of Interacting Galaxies |
 | Jianxiang Huang <br> 黄健翔 | BSc 2025 <br> 2025级本科 | Cold Gas Properties in Interacting Galaxies |
 | Boyu Yang <br> 杨博宇 | BSc 2025 <br> 2025级本科 | Black Hole Activity in Interacting Galaxies |
 | Yushuo Bai <br> 白雨硕 | BSc 2025 <br> 2025级本科 | Star Formation and Galaxy Structure in Interacting Galaxies |
-| Shuocheng Wang <br> 王烁程 | BSc 2025 <br> 2025级本科 | Stellar Populations and Star Formation History from Galaxy Spectra |
+| Shuocheng Wang <br> 王烁程 | BSc 2025 <br> 2025级本科 | Star Formation History of Merging Galaxies |
 | Yehang Niu <br> 牛晔航 | BSc 2025 <br> 2025级本科 | Galaxy Quenching across Environments |
 
 ---
